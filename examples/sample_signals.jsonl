@@ -1,0 +1,4 @@
+{"ts": "2026-12-07T14:51:00Z", "symbol": "MU", "contract": "MU 690C 2026-12-11", "grade": "S", "score": 86, "premium_usd": 920000, "delta_vol": 3000, "oi": 1200, "outcome_pct": 2.27}
+{"ts": "2026-12-07T15:20:00Z", "symbol": "SPY", "contract": "SPY 724C 2026-12-08", "grade": "S", "score": 86, "premium_usd": 810000, "delta_vol": 5200, "oi": 9100, "outcome_pct": -0.41}
+{"ts": "2026-12-07T16:05:00Z", "symbol": "TSLA", "contract": "TSLA 380C 2026-12-12", "grade": "A", "score": 68, "premium_usd": 340000, "delta_vol": 2100, "oi": 700, "outcome_pct": 1.85}
+{"ts": "2026-12-07T17:40:00Z", "symbol": "INTC", "contract": "INTC 55P 2026-12-12", "grade": "A", "score": 64, "premium_usd": 880000, "delta_vol": 1600, "oi": 2350, "outcome_pct": null}
